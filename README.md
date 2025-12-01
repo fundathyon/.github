@@ -1,7 +1,3 @@
-Aquí tienes un **README.md profesional, limpio y pensado para aparecer en la pantalla principal de la organización *Fundathyon***. Está escrito para dar identidad, propósito y contexto, y lo puedes ajustar conforme vayas definiendo más productos.
-
----
-
 # 🌐 **Fundathyon**
 
 Bienvenido a **Fundathyon**, un ecosistema de herramientas tecnológicas diseñadas para impulsar startups, desarrolladores y organizaciones a construir productos modernos, seguros y escalables desde el día uno.
@@ -90,13 +86,3 @@ Fundathyon es una comunidad colaborativa enfocada en crear herramientas que real
 ## 🏁 **Licencia**
 
 Este proyecto y todos los demás repositorios están bajo la licencia MIT, salvo que se indique lo contrario.
-
----
-
-Si quieres, también puedo:
-
-✅ diseñarte un **banner SVG** para que aparezca arriba del README
-✅ preparar el README como **profile repo** (fundathyon/.github)
-✅ generar una versión minimalista o más corporativa
-
-¿Quieres alguna versión alternativa?
